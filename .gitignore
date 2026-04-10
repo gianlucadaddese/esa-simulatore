@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+.idea/
+.vscode/
+
+.DS_Store
+Thumbs.db
